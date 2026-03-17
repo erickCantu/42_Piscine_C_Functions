@@ -1,2 +1,2 @@
-# 42_Piscine_C_Functions
+# 42 Piscine C Functions
 A collection of 42 Piscine functions
